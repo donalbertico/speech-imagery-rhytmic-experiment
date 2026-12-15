@@ -1,0 +1,6 @@
+
+# participant recordings stay local
+data/
+.idea/
+__pycache__/
+*.pyc
